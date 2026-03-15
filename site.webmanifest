@@ -1,0 +1,15 @@
+{
+  "name": "We Care",
+  "short_name": "We Care",
+  "start_url": "/aged-care/",
+  "display": "standalone",
+  "background_color": "#f4f9ff",
+  "theme_color": "#2091d2",
+  "icons": [
+    {
+      "src": "./assets/placeholders/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

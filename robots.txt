@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://strllan.github.io/aged-care/sitemap.xml

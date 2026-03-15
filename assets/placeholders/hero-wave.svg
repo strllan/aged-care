@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Blue website placeholder artwork</title>
+  <desc id="desc">Abstract layered blue shapes used as a temporary hero image placeholder.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b2942"/>
+      <stop offset="45%" stop-color="#145f98"/>
+      <stop offset="100%" stop-color="#5ec3ea"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1100" fill="url(#bg)"/>
+  <circle cx="1160" cy="240" r="280" fill="url(#glow)"/>
+  <circle cx="320" cy="920" r="360" fill="#0d3a5d" opacity="0.35"/>
+  <path d="M0 730C158 648 263 627 429 645C595 663 676 786 859 801C1085 821 1242 661 1600 520V1100H0Z" fill="#092238" opacity="0.52"/>
+  <path d="M0 603C173 520 310 485 495 506C680 527 819 642 1014 654C1184 664 1351 593 1600 428V1100H0Z" fill="#1b6ba2" opacity="0.32"/>
+  <path d="M0 480C168 392 317 349 489 373C702 402 776 561 987 566C1168 569 1337 469 1600 286V1100H0Z" fill="#8fdcff" opacity="0.16"/>
+</svg>
